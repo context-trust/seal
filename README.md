@@ -61,3 +61,7 @@ curl -s https://polygon-bor-rpc.publicnode.com -X POST -H 'Content-Type: applica
 ```
 
 *cøntextTrust · Apache-2.0 · proof, not promises.*
+
+## Caminho pós-quântico
+
+O que o selo prova hoje diante de um computador quântico, a limitação que declaramos e o desenho proposto: [POS-QUANTICO.md](POS-QUANTICO.md). Desenho público, ainda não implementado.
