@@ -1,6 +1,6 @@
 {
   "name": "@contexttrust/seal",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "publishConfig": {
     "access": "public"
   },
@@ -29,7 +29,9 @@
     "SPEC.md",
     "README.md",
     "LICENSE",
-    "NOTICE"
+    "NOTICE",
+    "CONTRATOS.md",
+    "POS-QUANTICO.md"
   ],
   "sideEffects": false,
   "keywords": [
