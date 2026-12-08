@@ -62,8 +62,10 @@ separado do `ANCHOR_ROLE`. Uma auditoria externa apontou a mistura em 19/ago/202
 está certa: o comentário não foi atualizado quando o contrato foi.
 
 O que envelheceu é o rótulo, não o código. Nome do contrato, papéis e comportamento
-sempre foram os da V8.0.0, e você confere isso **chamando o contrato**, não lendo o
-comentário. A V7.5.0 tinha um papel só; a V8.0.0 separou dois:
+sempre foram os da linha V8, e você confere isso **chamando o contrato**, não lendo o
+comentário. `version()` (seletor `0x54fd4d50`) responde `8.1.0`, medido em 8/dez/2026 com a
+mesma implementação `0xCb7D14A2…` da tabela acima. A V7.5.0 tinha um papel só; a partir da
+V8.0.0 são dois:
 
 ```bash
 # REGISTRAR_ROLE() — seletor 0xf68e9553 — só existe a partir da V8.0.0

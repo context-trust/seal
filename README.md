@@ -21,7 +21,7 @@ npm run build
 npm test
 ```
 
-Saída esperada em 15/ago/2026: **24 testes, 24 passando**.
+Saída esperada (medida de novo em 8/dez/2026): **24 testes, 24 passando**. A pasta `test/` vai também dentro do pacote do npm a partir da 1.4.4, então dá para rodar a conformidade a partir do tarball, sem clonar este repositório.
 
 ## De onde vêm os vetores de teste
 
@@ -44,7 +44,7 @@ Uma versão anterior deste README dizia que os vetores eram sintéticos. Estava 
 O pacote publicado é imutável por versão:
 
 ```bash
-npm view @contexttrust/seal@1.4.1 dist.integrity
+npm view @contexttrust/seal@1.4.4 dist.integrity
 ```
 
 Um selo real, verificável por qualquer um, sem cadastro:
@@ -60,8 +60,10 @@ curl -s https://polygon-bor-rpc.publicnode.com -X POST -H 'Content-Type: applica
   -d '{"jsonrpc":"2.0","id":1,"method":"eth_call","params":[{"to":"0x70a656FDcf9Cab966a5C9c283563a22f3D813c32","data":"0x54fd4d50"},"latest"]}'
 ```
 
-*cøntextTrust · Apache-2.0 · proof, not promises.*
+A resposta é a string ABI de `version()`; em 8/dez/2026 ela decodifica para `8.1.0`.
 
 ## Caminho pós-quântico
 
-O que o selo prova hoje diante de um computador quântico, a limitação que declaramos e o desenho proposto: [POS-QUANTICO.md](POS-QUANTICO.md). Desenho público, ainda não implementado.
+O que o selo prova hoje diante de um computador quântico, a limitação que declaramos e o desenho proposto: [POS-QUANTICO.md](POS-QUANTICO.md). Desenho público; a especificação do selo ainda não mudou.
+
+*cøntextTrust · Apache-2.0 · proof, not promises.*

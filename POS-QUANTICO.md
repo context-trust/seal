@@ -58,6 +58,10 @@ Para o que já foi emitido: uma **época de renovação**, em que o conjunto das
 | Segunda âncora no Bitcoin | em produção no serviço de âncora |
 | Tudo o mais desta página | **não implementado** |
 
+Esta tabela trata da **especificação do selo** (SPEC.md). Aplicações construídas sobre o selo podem adotar partes deste desenho antes; isso não muda a especificação nem a forma de verificar um selo.
+
+**Conferido em 8/dez/2026:** a segunda âncora no Bitcoin segue em produção, com todas as épocas diárias carimbadas e confirmadas por OpenTimestamps (129 até esta data). O restante segue como na tabela.
+
 ## 7. Prova de data deste desenho
 
 Dois documentos internos foram ancorados em 3 de dezembro de 2026, na época diária que fecha às 00:00 UTC:
