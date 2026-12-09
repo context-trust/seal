@@ -44,7 +44,7 @@ Uma versão anterior deste README dizia que os vetores eram sintéticos. Estava 
 O pacote publicado é imutável por versão:
 
 ```bash
-npm view @contexttrust/seal@1.4.4 dist.integrity
+npm view @contexttrust/seal@1.4.5 dist.integrity
 ```
 
 Um selo real, verificável por qualquer um, sem cadastro:
