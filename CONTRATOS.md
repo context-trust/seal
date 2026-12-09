@@ -154,8 +154,9 @@ ninguém *lista* os detentores. A resposta certa não é pedir confiança: é **
 e o comando que confere cada linha**. `hasRole` responde para qualquer endereço; o que
 falta ao público é saber *quais* endereços perguntar. Aqui estão.
 
-Medido em 20/ago/2026, por `RoleGranted`/`RoleRevoked` do bloco zero ao topo (ordenados por
-bloco **e** `logIndex`) e cada linha confirmada por `hasRole` em três RPCs:
+Medido em 20/ago/2026 e de novo em 9/dez/2026, por `RoleGranted`/`RoleRevoked` do bloco zero
+ao topo (ordenados por bloco **e** `logIndex`) e cada linha confirmada por `hasRole` (três RPCs
+em agosto, dois em dezembro):
 
 | Conta | Papéis hoje |
 |---|---|
@@ -163,6 +164,14 @@ bloco **e** `logIndex`) e cada linha confirmada por `hasRole` em três RPCs:
 | `0x15845955DeCBC5374Da5AEE2Fc8C8b5ff291876d` (operação do protocolo) | `ANCHOR_ROLE` e `REGISTRAR_ROLE` no ContentRegistry · `OPERATOR_ROLE` no HourlyAnchor |
 | `0x903EC33cAa5915186EEAA634fF9cD972b2D013a3` (operação da trustLayers) | `REGISTRAR_ROLE` no ContentRegistry · `VAULT_PINNER_ROLE` no PreservationVault |
 | `0x00B7DA72007736Cb2757C374a074b82867C8f9bB` (espelho pós-quântico) | `ANCHOR_ROLE` no MirrorAnchor |
+| `0xA02274B32cBA5ecA356148BEB2Addd40a3CED795` (âncora das épocas do trustLayers Proof) | `ANCHOR_ROLE` no ContentRegistry, desde 25/ago/2026 (bloco 92641724) |
+
+> **Correção de 9/dez/2026.** A última linha faltava. A conta recebeu o `ANCHOR_ROLE` cinco dias
+> depois da medição de agosto e ficou fora desta tabela até a remedição de hoje, embora assine
+> a transação de cada época desde então, à vista de qualquer um. Ela não tem
+> `DEFAULT_ADMIN_ROLE`, `UPGRADER_ROLE` nem `PAUSER_ROLE` em nenhum dos oito contratos. As
+> demais linhas conferem sem mudança. Uma tabela medida uma vez envelhece; esta passa a ser
+> remedida a cada release.
 
 ```bash
 # conferir qualquer linha (exemplo: DEFAULT_ADMIN do ContentRegistry):
