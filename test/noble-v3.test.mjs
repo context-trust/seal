@@ -34,7 +34,7 @@ test('🔒 e continua REPROVANDO adulterada nas duas formas — a tolerância n�
   assert.equal(await pkg.verifySignature(v.compositeHash, ruim, hx(v.pubkey)), false)
 })
 
-test('⛔ formato errado FALHA com mensagem clara, não com TypeError críptico do @noble', async () => {
+test('formato errado FALHA com mensagem clara, não com TypeError críptico do @noble', async () => {
   const v = comAssinatura
   const casos = [
     ['pubkey curta demais', v.signature, 'ab'.repeat(16)],

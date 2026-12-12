@@ -532,7 +532,7 @@ export const MAX_TIMESTAMP_SKEW_MS = 5 * 60 * 1000
  * íntegros. Num produto cuja missão é prova, negar prova legítima é o pior erro
  * possível. Hoje o motor devolve `formatDeprecated: true` e mantém a validade.
  *
- * ⛔ Emitir em V1.0 já era impossível por construção: `sealContent` só chama
+ * Emitir em V1.0 já era impossível por construção: `sealContent` só chama
  * `createCompositeHash` com `SEAL_BINDING_DOMAIN`. `createLegacyCompositeHash`
  * existe exclusivamente para RECONHECER envelopes antigos na verificação.
  */
