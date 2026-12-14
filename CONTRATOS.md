@@ -158,9 +158,13 @@ Medido em 20/ago/2026, de novo em 9/dez/2026 e conferido por `hasRole` em 14/dez
 ao topo (ordenados por bloco **e** `logIndex`) e cada linha confirmada por `hasRole` (três RPCs
 em agosto, dois em dezembro):
 
+> **Correção de 14/dez/2026.** A primeira linha dizia `UPGRADER_ROLE` "nos oito contratos". São sete:
+> o MirrorAnchor é implantado direto, sem proxy, e não tem esse papel (`hasRole` devolve `false`). As cinco
+> linhas foram conferidas de novo por `hasRole` no bloco 99.032.772; nenhuma outra mudou.
+
 | Conta | Papéis hoje |
 |---|---|
-| `0xcf062C6A1d621090542B0344C4E47aB6663e45e7` (hardware wallet, admin) | `DEFAULT_ADMIN_ROLE`, `UPGRADER_ROLE` e `PAUSER_ROLE` nos oito contratos · `MINTER_ROLE` no TrustSealNFT e no CTXToken · `ADMIN_ROLE` no MirrorAnchor |
+| `0xcf062C6A1d621090542B0344C4E47aB6663e45e7` (hardware wallet, admin) | `DEFAULT_ADMIN_ROLE` e `PAUSER_ROLE` nos oito contratos · `UPGRADER_ROLE` nos sete proxies (o MirrorAnchor não é atualizável) · `MINTER_ROLE` no TrustSealNFT e no CTXToken · `ADMIN_ROLE` no MirrorAnchor |
 | `0x15845955DeCBC5374Da5AEE2Fc8C8b5ff291876d` (operação do protocolo) | `ANCHOR_ROLE` e `REGISTRAR_ROLE` no ContentRegistry · `OPERATOR_ROLE` no HourlyAnchor |
 | `0x903EC33cAa5915186EEAA634fF9cD972b2D013a3` (operação da trustLayers) | `REGISTRAR_ROLE` no ContentRegistry · `VAULT_PINNER_ROLE` no PreservationVault |
 | `0x00B7DA72007736Cb2757C374a074b82867C8f9bB` (espelho pós-quântico) | `ANCHOR_ROLE` no MirrorAnchor |
