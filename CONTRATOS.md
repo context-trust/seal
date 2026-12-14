@@ -63,7 +63,7 @@ está certa: o comentário não foi atualizado quando o contrato foi.
 
 O que envelheceu é o rótulo, não o código. Nome do contrato, papéis e comportamento
 sempre foram os da linha V8, e você confere isso **chamando o contrato**, não lendo o
-comentário. `version()` (seletor `0x54fd4d50`) responde `8.1.0`, medido em 8/dez/2026 com a
+comentário. `version()` (seletor `0x54fd4d50`) responde `8.1.0`, medido em 14/dez/2026 com a
 mesma implementação `0xCb7D14A2…` da tabela acima. A V7.5.0 tinha um papel só; a partir da
 V8.0.0 são dois:
 
@@ -154,7 +154,7 @@ ninguém *lista* os detentores. A resposta certa não é pedir confiança: é **
 e o comando que confere cada linha**. `hasRole` responde para qualquer endereço; o que
 falta ao público é saber *quais* endereços perguntar. Aqui estão.
 
-Medido em 20/ago/2026 e de novo em 9/dez/2026, por `RoleGranted`/`RoleRevoked` do bloco zero
+Medido em 20/ago/2026, de novo em 9/dez/2026 e conferido por `hasRole` em 14/dez/2026, por `RoleGranted`/`RoleRevoked` do bloco zero
 ao topo (ordenados por bloco **e** `logIndex`) e cada linha confirmada por `hasRole` (três RPCs
 em agosto, dois em dezembro):
 
@@ -206,7 +206,9 @@ contrato **novo**, publicado aqui quando existir.
 ## O que estes contratos não provam
 
 Publicar endereço e código não prova que a rede está **em operação**. As leituras da tabela
-acima dizem isso sozinhas: o token está em modo sombra (`totalSupply()` devolve 0) e não há
-validador ativo (`activeValidatorCount()` devolve 0). O júri existe como **parâmetro** no
+acima dizem isso sozinhas: o token nunca foi emitido (`totalSupply()` e `totalVerifications()`
+devolvem 0) e não há validador ativo (`activeValidatorCount()` devolve 0). O contrato do token
+não é usado para selar, ancorar nem verificar, e nenhum token foi vendido, distribuído ou
+prometido. O júri existe como **parâmetro** no
 contrato, não como gente decidindo disputa. Contrato escrito não é rede rodando, e
 preferimos escrever isso aqui a deixar alguém descobrir depois.

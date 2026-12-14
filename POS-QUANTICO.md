@@ -51,16 +51,21 @@ Para o que já foi emitido: uma **época de renovação**, em que o conjunto das
 
 ## 6. Estado
 
-| Item | Estado em 3/dez/2026 |
+| Item | Estado em 14/dez/2026 |
 |---|---|
-| Desenho e análise de falhas | escritos e datados (hashes abaixo) |
-| Época de renovação, primeiro manifesto | feita |
-| Segunda âncora no Bitcoin | em produção no serviço de âncora |
-| Tudo o mais desta página | **não implementado** |
+| Desenho e análise de falhas | escritos e datados em 3/dez/2026 (hashes abaixo) |
+| Época de renovação, primeiro manifesto | feita em 3/dez/2026 |
+| Segunda âncora no Bitcoin | em produção: 142 épocas diárias confirmadas por OpenTimestamps até 14/dez/2026 |
+| Cada raiz inclui as raízes anteriores | em produção desde a época 143 (13/dez/2026) |
+| Atestado da raiz com SLH-DSA | código pronto no serviço de âncora; **não ligado**, aguarda a criação da chave |
+| Assinatura composta Ed25519 + ML-DSA-65 no selo | **não implementado**; a SPEC continua V1.2 |
+| A folha compromete também o SHA-256 do conteúdo | **não implementado** |
 
-Esta tabela trata da **especificação do selo** (SPEC.md). Aplicações construídas sobre o selo podem adotar partes deste desenho antes; isso não muda a especificação nem a forma de verificar um selo.
+Esta tabela trata da **especificação do selo** (SPEC.md) e do serviço de âncora das épocas. Aplicações construídas sobre o selo podem adotar partes deste desenho antes; isso não muda a especificação nem a forma de verificar um selo.
 
-**Conferido em 8/dez/2026:** a segunda âncora no Bitcoin segue em produção, com todas as épocas diárias carimbadas e confirmadas por OpenTimestamps (129 até esta data). O restante segue como na tabela.
+Um exemplo, medido em 14/dez/2026: o embrulho híbrido de chaves de conteúdo (X-Wing, X25519 + ML-KEM-768) já roda no serviço de uma aplicação, o trustLayers Proof, e chega aos usuários dela com as próximas versões. Isso é da aplicação, não da especificação do selo.
+
+Histórico desta tabela: em 3/dez/2026, só o desenho, o manifesto e a âncora no Bitcoin existiam; em 8/dez/2026 eram 129 épocas confirmadas no Bitcoin.
 
 ## 7. Prova de data deste desenho
 

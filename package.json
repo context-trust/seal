@@ -1,6 +1,6 @@
 {
   "name": "@contexttrust/seal",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "publishConfig": {
     "access": "public"
   },
@@ -32,6 +32,7 @@
     "NOTICE",
     "CONTRATOS.md",
     "POS-QUANTICO.md",
+    "CHANGELOG.md",
     "test"
   ],
   "sideEffects": false,
