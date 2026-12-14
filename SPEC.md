@@ -280,7 +280,7 @@ temporal, não a autoria.
 |---|---|---|
 | **V1.2** | com `ancestry` | atual |
 | **V1.1** | sem `ancestry` | válida (produz hash idêntico a V1.2 sem linhagem) |
-| **V1.0** | sem `bindingDomain` | **rejeitada** após 2026-06-01 (vulnerável a replay) |
+| **V1.0** | sem `bindingDomain` | não se emite (vulnerável a replay). A verificação de um selo íntegro antigo confere e sinaliza `formatDeprecated: true`; o corte de 2026-06-01 vale só para emissão (CRIT-006) |
 
 ### 7.5 Prova de inclusão on-chain
 Selos **PODEM** ser ancorados em lote via árvore Merkle:

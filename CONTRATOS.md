@@ -130,6 +130,9 @@ primeiros bytes do keccak-256 da assinatura, e a resposta vem em hexadecimal.
 | `BFT_QUORUM()` | ValidatorRegistry | `0x16d46227` | **15** |
 | `activeValidatorCount()` | ValidatorRegistry | `0x2340e8d3` | **0** |
 | `totalSupply()` | CTXToken | `0x18160ddd` | **0** |
+| `totalVerifications()` | CTXToken | `0xac90c140` | **0** |
+
+As duas leituras do CTXToken foram refeitas em 14/dez/2026, no bloco 99.037.680, e continuam 0.
 
 ```bash
 curl -s https://polygon-bor-rpc.publicnode.com -X POST -H 'Content-Type: application/json' \
@@ -209,10 +212,6 @@ contrato **novo**, publicado aqui quando existir.
 
 ## O que estes contratos não provam
 
-Publicar endereço e código não prova que a rede está **em operação**. As leituras da tabela
-acima dizem isso sozinhas: o token nunca foi emitido (`totalSupply()` e `totalVerifications()`
-devolvem 0) e não há validador ativo (`activeValidatorCount()` devolve 0). O contrato do token
-não é usado para selar, ancorar nem verificar, e nenhum token foi vendido, distribuído ou
-prometido. O júri existe como **parâmetro** no
-contrato, não como gente decidindo disputa. Contrato escrito não é rede rodando, e
-preferimos escrever isso aqui a deixar alguém descobrir depois.
+Publicar endereço e código não prova que a rede está **em operação**.
+
+CTXToken é um contrato implantado na Polygon. A biblioteca não exige CTX para selar ou verificar conteúdo. Os contadores da tabela descrevem o estado observado no bloco indicado. A expressão "modo sombra", usada em versões anteriores deste arquivo, referia-se a um registro experimental mantido fora do contrato. Este pacote não oferece CTX nem estabelece conversão, distribuição ou resgate. Os parâmetros de júri no código não demonstram que validadores tenham decidido disputas.
