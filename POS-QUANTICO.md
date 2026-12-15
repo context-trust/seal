@@ -1,6 +1,6 @@
 # Selo cøntextTrust: caminho pós-quântico
 
-Estado: **desenho público, ainda não implementado.** Este documento diz o que o selo prova hoje, onde ele depende de criptografia que pode cair, e o que vai mudar. Publicado em 3 de dezembro de 2026.
+Estado: **desenho público, com partes já em produção** (a seção 6 diz quais). Este documento diz o que o selo prova hoje, onde ele depende de criptografia que pode cair, e o que vai mudar. Publicado em 3 de dezembro de 2026.
 
 Nada aqui altera a especificação vigente ([SPEC.md](SPEC.md), V1.2). Selos já emitidos continuam verificando do mesmo jeito, para sempre.
 
@@ -55,7 +55,7 @@ Para o que já foi emitido: uma **época de renovação**, em que o conjunto das
 |---|---|
 | Desenho e análise de falhas | escritos e datados em 3/dez/2026 (hashes abaixo) |
 | Época de renovação, primeiro manifesto | feita em 3/dez/2026 |
-| Segunda âncora no Bitcoin | em produção: 142 épocas diárias confirmadas por OpenTimestamps até 14/dez/2026 |
+| Segunda âncora no Bitcoin | em produção: 146 épocas diárias confirmadas por OpenTimestamps até 15/dez/2026 |
 | Cada raiz inclui as raízes anteriores | em produção desde a época 143 (13/dez/2026) |
 | Atestado da raiz com SLH-DSA | **em produção desde 15/dez/2026**: cada época ancorada recebe uma assinatura SLH-DSA-SHA2-128s (FIPS 205) da raiz; as épocas antigas são atestadas aos poucos. Chave pública abaixo |
 | Assinatura composta Ed25519 + ML-DSA-65 no selo | **não implementado**; a SPEC continua V1.2 |
@@ -65,7 +65,7 @@ Esta tabela trata da **especificação do selo** (SPEC.md) e do serviço de ânc
 
 Um exemplo, medido em 14/dez/2026: o embrulho híbrido de chaves de conteúdo (X-Wing, X25519 + ML-KEM-768) já roda no serviço de uma aplicação, o trustLayers Proof, e chega aos usuários dela com as próximas versões. Isso é da aplicação, não da especificação do selo.
 
-Histórico desta tabela: em 3/dez/2026, só o desenho, o manifesto e a âncora no Bitcoin existiam; em 8/dez/2026 eram 129 épocas confirmadas no Bitcoin; em 14/dez/2026 o atestado SLH-DSA aguardava a criação da chave.
+Histórico desta tabela: em 3/dez/2026, só o desenho, o manifesto e a âncora no Bitcoin existiam; em 8/dez/2026 eram 129 épocas confirmadas no Bitcoin; em 14/dez/2026 eram 142 confirmadas e o atestado SLH-DSA aguardava a criação da chave.
 
 ### Chave pública do atestado das épocas
 

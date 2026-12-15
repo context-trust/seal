@@ -21,7 +21,7 @@ npm run build
 npm test
 ```
 
-Saída esperada (medida de novo em 14/dez/2026): **24 testes, 24 passando**. A pasta `test/` vai também dentro do pacote do npm a partir da 1.4.4, então dá para rodar a conformidade a partir do tarball, sem clonar este repositório.
+Saída esperada (medida de novo em 15/dez/2026): **24 testes, 24 passando**. A pasta `test/` vai também dentro do pacote do npm a partir da 1.4.4, então dá para rodar a conformidade a partir do tarball, sem clonar este repositório.
 
 ## De onde vêm os vetores de teste
 
@@ -61,6 +61,10 @@ curl -s https://polygon-bor-rpc.publicnode.com -X POST -H 'Content-Type: applica
 ```
 
 A resposta é a string ABI de `version()`; em 14/dez/2026 ela decodifica para `8.1.0`.
+
+## Whitepaper
+
+O whitepaper do protocolo (modelo de prova, selo, ancoragem, caminho pós-quântico, governança e o que o protocolo não garante): <https://contexttrust.io/whitepaper>.
 
 ## Caminho pós-quântico
 
