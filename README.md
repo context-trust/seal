@@ -21,7 +21,7 @@ npm run build
 npm test
 ```
 
-Saída esperada (medida de novo em 15/dez/2026): **24 testes, 24 passando**. A pasta `test/` vai também dentro do pacote do npm a partir da 1.4.4, então dá para rodar a conformidade a partir do tarball, sem clonar este repositório.
+Saída esperada (medida de novo em 21/dez/2026, a partir do tarball da 1.4.7): **24 testes, 24 passando**. A pasta `test/` vai também dentro do pacote do npm a partir da 1.4.4, então dá para rodar a conformidade a partir do tarball, sem clonar este repositório.
 
 ## De onde vêm os vetores de teste
 
@@ -44,7 +44,7 @@ Uma versão anterior deste README dizia que os vetores eram sintéticos. Estava 
 O pacote publicado é imutável por versão:
 
 ```bash
-npm view @contexttrust/seal@1.4.6 dist.integrity
+npm view @contexttrust/seal@1.4.7 dist.integrity
 ```
 
 Um selo real, verificável por qualquer um, sem cadastro:
@@ -60,15 +60,15 @@ curl -s https://polygon-bor-rpc.publicnode.com -X POST -H 'Content-Type: applica
   -d '{"jsonrpc":"2.0","id":1,"method":"eth_call","params":[{"to":"0x70a656FDcf9Cab966a5C9c283563a22f3D813c32","data":"0x54fd4d50"},"latest"]}'
 ```
 
-A resposta é a string ABI de `version()`; em 14/dez/2026 ela decodifica para `8.1.0`.
+A resposta é a string ABI de `version()`; em 21/dez/2026 ela decodifica para `8.1.0`.
 
 ## Whitepaper
 
-O whitepaper do protocolo (modelo de prova, selo, ancoragem, caminho pós-quântico, governança e o que o protocolo não garante): <https://contexttrust.io/whitepaper>.
+O whitepaper do protocolo (modelo de prova, selo, ancoragem, contratos, governança e o que o protocolo não garante), só com o que está em produção: <https://contexttrust.io/whitepaper>.
 
-## Caminho pós-quântico
+## Diante de um computador quântico
 
-O que o selo prova hoje diante de um computador quântico, a limitação que declaramos e o desenho proposto: [POS-QUANTICO.md](POS-QUANTICO.md). Desenho público; a especificação do selo ainda não mudou.
+O que já está em produção está na §8 do whitepaper. O desenho dos próximos passos, que ainda não está em produção e não muda a especificação do selo, está em [POS-QUANTICO.md](POS-QUANTICO.md).
 
 ## Histórico de versões
 
