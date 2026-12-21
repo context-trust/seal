@@ -1,6 +1,6 @@
 {
   "name": "@contexttrust/seal",
-  "version": "1.4.7",
+  "version": "1.4.8",
   "publishConfig": {
     "access": "public"
   },
@@ -33,7 +33,8 @@
     "CONTRATOS.md",
     "POS-QUANTICO.md",
     "CHANGELOG.md",
-    "test"
+    "test",
+    "tsconfig.json"
   ],
   "sideEffects": false,
   "keywords": [

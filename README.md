@@ -21,7 +21,28 @@ npm run build
 npm test
 ```
 
-Saída esperada (medida de novo em 21/dez/2026, a partir do tarball da 1.4.7): **24 testes, 24 passando**. A pasta `test/` vai também dentro do pacote do npm a partir da 1.4.4, então dá para rodar a conformidade a partir do tarball, sem clonar este repositório.
+Saída esperada (medida de novo em 21/dez/2026, a partir do tarball da 1.4.7): **24 testes, 24 passando**. A pasta `test/` vai também dentro do pacote do npm a partir da 1.4.4, e o `tsconfig.json` a partir da 1.4.8, então dá para compilar e rodar a conformidade a partir do tarball, sem clonar este repositório.
+
+## Usar a biblioteca
+
+```ts
+import { sealContent, verifySeal, generateKeyPair, exportKeyPair } from '@contexttrust/seal'
+const kp = await generateKeyPair()
+const { publicKey } = exportKeyPair(kp)   // a chave pública em hexadecimal
+const { envelope } = await sealContent({
+  text: 'o texto a selar',
+  author: { displayName: 'Ana', pubkey: publicKey },
+  privateKey: kp.privateKey,
+  platforms: [],
+  baseUrl: 'https://exemplo.org',          // para onde aponta o verifyUrl do envelope
+})
+const r = await verifySeal(envelope)       // r.valid · r.checks.hashMatch · r.checks.signatureValid · r.checks.sealIdMatch
+```
+
+Quem decide a validade é `r.valid`, que exige `hashMatch`, `signatureValid` e `sealIdMatch`. Dois campos do resultado dizem menos do que o nome sugere:
+
+- `checks.authorClaimed` (e o alias antigo `checks.authorVerified`, marcado como obsoleto) só diz que o envelope traz chave e nome. Não confere identidade: com a chave do autor trocada, ele continua `true`, e a assinatura falha.
+- `protocolVersion` é a fórmula que fechou o hash composto, não a versão declarada no envelope. Um envelope 1.2.0 sem `ancestry` fecha pela fórmula 1.1, que é idêntica (SPEC §7.4).
 
 ## De onde vêm os vetores de teste
 
@@ -44,7 +65,7 @@ Uma versão anterior deste README dizia que os vetores eram sintéticos. Estava 
 O pacote publicado é imutável por versão:
 
 ```bash
-npm view @contexttrust/seal@1.4.7 dist.integrity
+npm view @contexttrust/seal@1.4.8 dist.integrity
 ```
 
 Um selo real, verificável por qualquer um, sem cadastro:

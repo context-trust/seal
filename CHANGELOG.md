@@ -4,6 +4,7 @@ Cada versão publicada no npm é imutável. Esta lista diz o que mudou em cada u
 
 | Versão | Data | O que mudou |
 |---|---|---|
+| 1.4.8 | preparada em 21/dez/2026 | Só documentação e pacote. O `tsconfig.json` passa a ir no pacote, e `npm run build` funciona a partir do tarball. `README.md` ganha um exemplo de uso que roda e explica o que `authorClaimed`, `authorVerified` e `protocolVersion` dizem e o que não dizem. O `dist/` é byte a byte o da 1.4.7. |
 | 1.4.7 | 15/dez/2026 | Documentação e comentários. O símbolo de proibido sai de um comentário de `src/seal.ts` e do nome de um teste; o `dist/` difere da 1.4.6 só nesse comentário. `POS-QUANTICO.md`: a linha de estado do topo passa a dizer que partes do desenho já estão em produção, e a contagem do Bitcoin é a de 15/dez/2026. `README.md` aponta para o whitepaper. |
 | 1.4.6 | 15/dez/2026 | Só documentação. `POS-QUANTICO.md` com o estado de 15/dez/2026 (âncora no Bitcoin, raízes encadeadas, atestado SLH-DSA das épocas em produção, com a chave pública). `CONTRATOS.md`: esclarece o alcance dos contadores do CTXToken, com o bloco da leitura, e distingue o registro experimental das funções da biblioteca; os papéis foram conferidos de novo. `SPEC.md` §7.4: a linha do V1.0 passa a dizer o que o código faz (confere e sinaliza formato obsoleto). Este arquivo passa a existir. |
 | 1.4.5 | 9/dez/2026 | Só documentação. `CONTRATOS.md` com os papéis medidos de novo; faltava a conta que ancora as épocas. |
